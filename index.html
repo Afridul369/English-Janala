@@ -1,0 +1,216 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Janala</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      .active{
+            background-color: #422AD5;
+            color: white;
+        }
+    </style>
+
+  </head>
+  <body>
+    <section class="w-full bg-[#f8f8f8] fixed top-0 left-0">
+      <nav
+      class="w-10/12 mx-auto flex items-center justify-between py-7  z-50"
+    >
+      <div class="flex items-center">
+        <div class="">English</div>
+        <div class="">
+          <img src="./assets/logo.png" alt="" srcset="" />
+        </div>
+        <div class="">জানালা</div>
+      </div>
+      <div class="flex gap-5">
+        <a href="#FAQ">
+          <button
+          class="btn border border-[#422AD5] text-[#422AD5] hover:bg-[#422AD5] hover:text-white"
+        >
+          <img src="./assets/fa-circle-question.png" alt="" srcset="" />FAQ
+        </button>
+        </a>
+        <a href="#vocabulary">
+          <button
+          class="btn border border-[#422AD5] text-[#422AD5] hover:bg-[#422AD5] hover:text-white"
+        >
+          <img src="./assets/fa-book-open.png" alt="" srcset="" />Learn
+        </button>
+        </a>
+        <button
+          class="btn border border-[#422AD5] text-[#422AD5] hover:bg-[#422AD5] hover:text-white"
+        >
+          <img
+            src="./assets/fa-arrow-right-from-bracket.png"
+            alt=""
+            srcset=""
+          />Logout
+        </button>
+      </div>
+    </nav>
+    </section>
+
+    <section>
+      <div class="flex justify-between w-10/12 mx-auto py-8">
+        <div class="py-32">
+          <div class="text-5xl font-bold mb-5">
+            <span class="text-[#00BCFF]">English</span> Is Easy!!
+          </div>
+          <div class="w-[720px] mb-8">
+            আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+            আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
+            অন্য একটি Level এ
+          </div>
+          <div class="flex flex-col gap-4">
+            <input
+            type="text"
+            class="input validator"
+            required
+            placeholder="Enter Your Name"
+            min="1"
+            max="10"
+            title="Must be between be 1 to 10"
+            />
+            <input
+            type="number"
+            class="input validator"
+            required
+            placeholder="Enter Your Name"
+            min="1"
+            max="10"
+            title="Must be between be 1 to 10"
+            />
+            <button class="btn w-28 bg-[#422AD5] text-white">
+              Get Started
+            </button>
+          </div>
+        </div>
+        <div class="">
+          <img
+          class="w-11/12"
+          src="./assets/hero-student.png"
+          alt=""
+          srcset=""
+          />
+        </div>
+      </div>
+    </section>
+    
+    <!-- You can open the modal using ID.showModal() method -->
+<button class="btn" onclick="vocDetails.showModal()">open modal</button>
+<dialog id="vocDetails" class="modal">
+ <div class="modal-box">
+   <div id="vocabulary-details-container" class="">
+    
+   </div>
+  </div>
+</dialog>
+    <!-- Vocabulary -->
+    <section id="vocabulary" class="w-10/12 mx-auto py-4">
+      <div class="">
+        <h1 class="text-4xl font-bold text-center mb-8">
+          <span class="text-[#00BCFF]">Let's</span> Learn Vocabularies
+        </h1>
+      </div>
+      <div
+        id="vocabulary-container"
+        class="text-center flex justify-center gap-5 mb-8"
+      ></div>
+    </section>
+
+    <section
+      id="vocabulary-card-container"
+      class="w-10/12 mx-auto py-4 grid grid-cols-3 gap-5"
+    >
+      <div class="flex flex-col justify-center items-center col-span-full">
+        <img src="./assets/paragraph.png" alt="" />
+      </div>
+    </section>
+
+    <section id="FAQ" class="w-10/12 mx-auto py-12">
+      <div class="flex justify-center">
+        <h1 class="text-4xl font-bold"><span class="text-[#00BCFF]">Frequently</span> Asked Questions</h1>
+      </div>
+      <div class="flex flex-col gap-8 mt-12">
+        <div tabindex="0" class="collapse collapse-plus bg-base-100 border-base-300 border">
+        <div class="collapse-title font-semibold"> The difference between var, let, and const</div>
+        <div class="collapse-content text-sm">
+          var, let, and const are all used to declare variables in JavaScript, but they differ in scope and reassignment behavior. var is function-scoped, can be reassigned and redeclared, and is hoisted with an initial value of undefined, which can lead to unexpected behavior—so it’s mostly avoided in modern code. let and const are block-scoped, meaning they only exist inside the {} where they’re defined; let allows reassignment but not redeclaration in the same scope, while const does not allow reassignment or redeclaration and must be initialized at the time of declaration. In modern JavaScript, const is preferred by default, and let is used when a value needs to change.
+        </div>
+      </div>
+        <div tabindex="0" class="collapse collapse-plus bg-base-100 border-base-300 border">
+        <div class="collapse-title font-semibold">The difference between map(), forEach(), and filter()</div>
+        <div class="collapse-content text-sm">
+          the difference between map(), forEach(), and filter() and now map(), forEach(), and filter() are all array methods used to iterate over elements, but they serve different purposes: forEach() simply runs a function on each item and does not return a new array (it’s mainly for side effects), map() also runs a function on each item but returns a new array containing the transformed results, and filter() returns a new array containing only the elements that meet a specified condition. In short, use forEach() when you just want to execute something, map() when you want to transform data, and filter() when you want to select specific items.
+        </div>
+      </div>
+        <div tabindex="0" class="collapse collapse-plus bg-base-100 border-base-300 border">
+        <div class="collapse-title font-semibold">Explain arrow functions and how they are different from regular functions</div>
+        <div class="collapse-content text-sm">
+          Arrow functions are a shorter way to write functions in JavaScript, but the real difference isn’t just syntax — it’s behavior. The biggest distinction is how they handle this: arrow functions don’t have their own this; they inherit it from the surrounding scope, whereas regular functions get their own this depending on how they’re called. Arrow functions also don’t have their own arguments object and can’t be used as constructors with new, while regular functions can. So basically, arrow functions are great for short, cleaner callbacks and situations where you want this to stay tied to the outer context, while regular functions are better when you need dynamic this, constructors, or more traditional function behavior.
+        </div>
+      </div>
+        <div tabindex="0" class="collapse collapse-plus bg-base-100 border-base-300 border">
+        <div class="collapse-title font-semibold">How JavaScript Promises work</div>
+        <div class="collapse-content text-sm">
+          JavaScript Promises represent the eventual result of an asynchronous operation. They have three states: pending (initial state), fulfilled (operation completed successfully), and rejected (operation failed). Promises allow chaining with .then() for success handling and .catch() for errors, enabling cleaner asynchronous code without deeply nested callbacks.
+        </div>
+      </div>
+        <div tabindex="0" class="collapse collapse-plus bg-base-100 border-base-300 border">
+        <div class="collapse-title font-semibold">How closures work in JavaScript</div>
+        <div class="collapse-content text-sm">
+          A closure in JavaScript happens when a function retains access to variables from its outer (lexical) scope even after that outer function has finished executing.
+          Closures work because JavaScript functions capture their surrounding environment at the time they are created. This allows the inner function to access and remember those variables later.
+          In simple terms: a closure is a function that “remembers” the scope in which it was defined.
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+     <section class="w-10/12 flex justify-between mx-auto py-24">
+       <div class="">
+          <div class="flex items-center mb-2">
+            <div class="">English</div>
+            <div class="">
+              <img src="./assets/logo.png" alt="" srcset="" />
+            </div>
+            <div class="">জানালা</div>
+          </div>
+          <h1 class="font-medium text-lg mb-2">ইংরেজি শিখুন সহজে</h1>
+          <p class="text-base">Providing ED-Tech Applications since 2025</p>
+       </div>
+       <div class="">
+        <h1 class="font-semibold text-sm mb-2">Follow us</h1>
+        <div class="flex gap-5 mt-4">
+            <a href="https://www.facebook.com/md.abir.61087/">
+              <img src="./assets/fb-thumb.png" alt="" srcset="">
+            </a>
+            <a href="https://www.youtube.com/watch?v=3i5_v_sUZ04&list=RD3i5_v_sUZ04&start_radio=1">
+              <img src="./assets/youtube-thumb.png" alt="" srcset="">
+            </a>
+            <a href="">
+              <img src="./assets/instagram-thumb.png" alt="" srcset="">
+            </a>
+            <a href="https://github.com/Afridul369">
+              <img src="./assets/github-thumb.png" alt="" srcset="">
+            </a>
+        </div>
+       </div>
+     </section>
+
+     
+
+
+    <script src="./script/index.js"></script>
+  </body>
+</html>
